@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo Completo HTML + CSS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Mi Página Web</h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre">Sobre mí</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="flex-container">
+        <div>
+            <h2>Bienvenido</h2>
+            <p>Este es un ejemplo <strong>completo</strong> para tu examen. <span style="color:red;">Aprende</span> y practica.</p>
+            <a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank">Aprender más</a>
+        </div>
+        <img src="./ejemplo.jpg" alt="Imagen de ejemplo">
+    </section>
+
+    <section id="sobre">
+        <h2>Listas y Tablas</h2>
+        <h3>Lista ordenada</h3>
+        <ol>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ol>
+
+        <h3>Lista desordenada</h3>
+        <ul>
+            <li>Frontend</li>
+            <li>Backend</li>
+            <li>Fullstack</li>
+        </ul>
+
+        <h3>Tabla de ejemplo</h3>
+        <table>
+            <tr>
+                <th>Nombre</th>
+                <th>Edad</th>
+            </tr>
+            <tr>
+                <td>Juan</td>
+                <td>25</td>
+            </tr>
+            <tr>
+                <td>Ana</td>
+                <td>30</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="contacto">
+        <h2>Formulario de contacto</h2>
+        <form action="#" method="post">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje"></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+
+<section id="video">
+    <h2>Video de YouTube</h2>
+    <div class="video-container">
+        <iframe width="560" height="315" src="https://www.youtube.com/watch?v=dtbFPVxYhPk" 
+            title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen></iframe>
+    </div>
+</section>
+
+
+    <footer>
+        <p>&copy; 2025 Mi Página Web</p>
+        <cite>Creado como ejemplo de examen</cite>
+    </footer>
+</body>
+</html>

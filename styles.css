@@ -1,0 +1,140 @@
+/* Estilos generales */
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 25px; /* Espacio superior para el header */
+    color: #333;
+    line-height: 1.6;
+    background-color: #e0e0e0; /* Fondo gris */
+}
+header {
+    background: #333;
+    color: white;
+    padding: 1rem;
+    text-align: center; /* Centra el contenido del header */
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background: #444;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 1rem;
+    justify-content: center; /* Centra el menú horizontalmente */
+}
+
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+    transition: background 0.3s, color 0.3s, box-shadow 0.3s; /* Animación suave */
+    font-size: 1.3rem; /* Texto del menú más grande */
+}
+
+.menu li a:hover {
+    background: rgba(255,255,255,0.15); /* Fondo claro al pasar el mouse */
+    color: #ffd700; /* Cambia el color del texto */
+    box-shadow: 0 0 8px 2px #fff176; /* Efecto de iluminación */
+}
+
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+}
+
+.flex-container img {
+    max-width: 300px;
+    height: auto;
+}
+
+/* Tablas */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 1rem;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    font-size: larger;
+}
+th {
+    background: #52814d;
+}
+td {
+    background: #eca3a3;
+}
+
+#contacto h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+/* Formularios */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+input, textarea, button {
+    margin-bottom: 1rem;
+    padding: 8px;
+    font-size: 1rem;
+}
+button {
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background: #555;
+}
+
+/* ...existing code... */
+.video-container {
+    display: flex;
+    justify-content: center;
+}
+/* ...existing code... */
+
+/* ...existing code... */
+footer {
+    background: #bdbdbd;         /* Marco gris */
+    padding: 1.5rem 0;
+    text-align: center;          /* Centra el texto */
+    font-size: 1.3rem;           /* Letra más grande */
+    margin-top: 2rem;
+    border-radius: 12px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* ...existing
+
+/* Responsive */
+@media (max-width: 768px) {
+    .flex-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+}
